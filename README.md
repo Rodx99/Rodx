@@ -1,8 +1,8 @@
 # RodX · Portafolio
 
-Mi portafolio personal: quién soy, mi experiencia, mis proyectos y mi CV, en español e inglés. Soy egresado de Ingeniería de Sistemas en Santa Cruz de la Sierra, Bolivia, Desarrollo web full stack y diseño de interfaces, con base en redes. Me estoy especializando en seguridad de aplicaciones.
+Mi portafolio personal: quién soy, mi experiencia, mis proyectos y mi CV, en español e inglés. Soy egresado de Ingeniería de Sistemas en Santa Cruz de la Sierra, Bolivia, Desarrollo web full stack y diseño de interfaces, con base en redes. Más adelante quiero especializarme en ciberseguridad.
 
-**In English:** my personal portfolio, in Spanish and English: profile, internships, projects and résumé. Systems Engineering graduate: full-stack web development and interface design, with a networking background, now specializing in application security.
+**In English:** my personal portfolio, in Spanish and English: profile, internships, projects and résumé. Systems Engineering graduate: full-stack web development and interface design, with a networking background, planning to specialize in cybersecurity later on.
 
 **En vivo:** <https://rodx99.github.io/Rodx/>
 

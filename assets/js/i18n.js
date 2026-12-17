@@ -6,10 +6,10 @@
 
     var english = {
         "meta.title": "Rodrigo Robles López | Full-stack web development & design",
-        "meta.description": "Portfolio of Rodrigo Robles López (RodX), a Systems Engineering graduate: full-stack web development and interface design, with a networking background. Now specializing in application security.",
+        "meta.description": "Portfolio of Rodrigo Robles López (RodX), a Systems Engineering graduate: full-stack web development and interface design, with a networking background. Later I plan to specialize in cybersecurity.",
         "skip": "Skip to content",
         "hero.title": "Systems Engineering graduate",
-        "hero.tagline": "Full-stack web development and interface design, with a networking background. Now specializing in application security.",
+        "hero.tagline": "Full-stack web development and interface design, with a networking background. Later I plan to specialize in cybersecurity.",
         "hero.cv": "View résumé (PDF)",
         "nav.label": "Sections",
         "nav.profile": "Profile",
@@ -20,7 +20,7 @@
         "links.email": "Email",
         "lang.label": "Change language: Spanish or English",
         "profile.p1": "I am a Systems Engineering graduate from Santa Cruz de la Sierra, Bolivia, with ten months of software development internships: <strong>Odoo 17</strong> modules at Appex Bolivia and the <strong>React</strong> front end of a medical system at Rocazit. I have built websites since 2023, and outside the internships I build my own projects, with public code.",
-        "profile.p2": "I took the networking courses based on the <strong>Cisco CCNA</strong> curriculum and I work with Linux, Docker and SQL databases. I am now specializing in <strong>application security</strong>: in my projects I already apply JWT authentication, role-based access control and input validation.",
+        "profile.p2": "I took the networking courses based on the <strong>Cisco CCNA</strong> curriculum and I work with Linux, Docker and SQL databases. In my projects I already apply JWT authentication, role-based access control and input validation, and later I plan to specialize in <strong>cybersecurity</strong>, starting with the security of the applications I build.",
         "skills.back.title": "Backend &amp; data",
         "skills.back.text": "C#, ASP.NET Core, Python, FastAPI, PostgreSQL, SQL Server and MySQL",
         "skills.odoo.text": "Modules in Python, XML (QWeb) and JavaScript",
