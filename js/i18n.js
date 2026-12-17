@@ -37,7 +37,7 @@
             "experience.item1.date": "Sep 2025 - Feb 2026",
             "experience.item1.role": "Odoo Technical Intern",
             "experience.item1.text": "Programmed custom modules in Python and XML: dynamic web snippets, multi-branch stock rules, and SKU rollout. Built pricing segmentation business rules (retail and authorized wholesale price lists). Designed and adapted reports (purchases/invoices) locally, managed with Git and deployed to production branches. Implemented E-learning modules and interactive maps with branch geolocation.",
-            "experience.item2.date": "Sep - Dec 2025",
+            "experience.item2.date": "Sep - Dec 2024",
             "experience.item2.role": "Frontend &amp; Web Developer",
             "experience.item2.text": "Web Design &amp; Branding: created landing pages consistent with Rocaz IT's brand identity for each service. Dr. Clic medical system (React): developed specialized modules within the medical management system, expanding from general medicine. Dental Module: designed and implemented the web interface and extended the database for dental clinical records (morphology, occlusion, and visual charting).",
             "experience.item3.date": "Aug - Dec 2024",
