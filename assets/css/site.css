@@ -41,6 +41,7 @@
     --texto-s: 0.9375rem;
     --texto-m: 1rem;
     --texto-l: 1.125rem;
+    --texto-xl: 1.375rem;
     --texto-nombre: clamp(2.375rem, 1.6rem + 2.6vw, 3.25rem);
 
     --espacio-1: 0.25rem;
@@ -459,7 +460,7 @@ html {
         padding: 0;
         background: none;
         border: 0;
-        font-size: 1.375rem;
+        font-size: var(--texto-xl);
         letter-spacing: -0.02em;
     }
 
