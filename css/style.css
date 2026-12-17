@@ -82,7 +82,7 @@ body::after {
     font-family: 'Azonix';
     src: url('../fonts/AzonixRegular.eot');
     src: url('../fonts/AzonixRegular.eot?#iefix') format('embedded-opentype'),
-         url('/fonts/AzonixRegular.woff2') format('woff2'),
+         url('../fonts/AzonixRegular.woff2') format('woff2'),
          url('../fonts/AzonixRegular.woff') format('woff'),
          url('../fonts/AzonixRegular.svg#AzonixRegular') format('svg');
     font-weight: normal;
