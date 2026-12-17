@@ -33,6 +33,7 @@
     --acento-suave: #e2efef;
     --acento-tinta: #ffffff;
     --seleccion: #cfe6e6;
+    --error: #b4232a;
 
     --fuente: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
@@ -70,6 +71,7 @@
         --acento-suave: #12292b;
         --acento-tinta: #06201f;
         --seleccion: #1d4242;
+        --error: #f2777a;
     }
 }
 
@@ -730,7 +732,7 @@ html {
 
 .campo input:user-invalid,
 .campo textarea:user-invalid {
-    border-color: #b4232a;
+    border-color: var(--error);
 }
 
 .formulario__trampa {
