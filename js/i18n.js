@@ -3,8 +3,8 @@
 
     var translations = {
         en: {
-            "meta.title": "RodX | Junior Full-Stack Developer (React, Python, Odoo ERP)",
-            "meta.description": "RodX's portfolio, a junior developer specialized in Odoo ERP, React and full-stack development. Projects, experience and contact.",
+            "meta.title": "RodX | Networking, Security & Full-Stack Development",
+            "meta.description": "Portfolio of Rodrigo Robles (RodX), a Systems Engineering graduate focused on networking and information security, with full-stack and Odoo development experience.",
             "nav.home": "Home",
             "nav.about": "About",
             "nav.service": "Skills",
@@ -13,12 +13,12 @@
             "nav.blog": "Projects",
             "nav.contact": "Contact",
             "hero.im": "I'm",
-            "hero.roles": "Software Developer, Odoo Technical Developer, .NET / C# Developer, React &amp; Python Developer",
+            "hero.roles": "Networking &amp; Information Security, .NET / C# Developer, Odoo Technical Developer, React &amp; Python Developer",
             "hero.contactBtn": "Contact Me",
             "hero.cvBtn": "View Resume",
             "about.eyebrow": "About Me",
-            "about.title": "Full-Stack &amp; ERP Developer",
-            "about.text": "Software developer focused on building business solutions and modern web platforms. I have hands-on experience implementing advanced customizations in <strong>Odoo ERP (Python/XML)</strong>, building dynamic, interactive interfaces with <strong>React</strong>, and developing APIs and backend services with <strong>.NET / C#</strong>. Passionate about clean architecture, process optimization, and full-stack web development.",
+            "about.title": "Development, Networking &amp; Security",
+            "about.text": "Systems Engineering graduate with software development internships: <strong>Odoo ERP (Python/XML)</strong> modules, <strong>React</strong> interfaces and <strong>.NET / C#</strong> APIs. At university I took the networking courses based on the <strong>Cisco CCNA</strong> curriculum, and in my projects I apply JWT authentication, role-based access control and input validation. I'm now moving toward <strong>information security</strong>: monitoring, incident management and access control.",
             "about.downloadBtn": "Download Resume",
             "about.skill3": ".NET / C# &amp; Backend (PostgreSQL, REST APIs)",
             "about.skill4": "UI/UX Design &amp; Responsive Web",
@@ -30,8 +30,8 @@
             "service.item2.text": "Building interactive web apps, admin dashboards, and dynamic medical or business interfaces with React, JavaScript, and modern frontend tooling.",
             "service.item3.title": "Full-Stack Development &amp; APIs",
             "service.item3.text": "Designing and implementing robust APIs in .NET, modeling relational databases (PostgreSQL/MySQL), and structuring scalable architectures.",
-            "service.item4.title": "Web Design &amp; UI/UX",
-            "service.item4.text": "Responsive layouts for mobile devices, corporate landing pages optimized for SEO, and institutional websites.",
+            "service.item4.title": "Networking &amp; Security",
+            "service.item4.text": "VLSM subnetting, VLANs, ACLs and OSPF with Cisco IOS, plus secure development: JWT authentication, role-based access control and input validation.",
             "experience.eyebrow": "A Summary",
             "experience.title": "Work Experience",
             "experience.item1.date": "Sep 2025 - Feb 2026",
@@ -63,7 +63,9 @@
             "blog.item3.text": "UI/UX design from scratch for an English-learning platform. Responsive visual structuring, asset optimization, and a UX-focused interface.",
             "blog.item4.text": "Implemented visual improvements, interface redesign, and optimized interactive components for Rocaz IT's official corporate website.",
             "blog.item5.text": "Frontend markup and logic for a product catalog. Includes real-time client-side filtering and an e-commerce-focused navigation flow.",
-            "blog.item6.text": "Web platform with a smooth interface designed for booking appointments and exploring medical services. Implemented an intuitive, mobile-friendly design."
+            "blog.item6.text": "Web platform with a smooth interface designed for booking appointments and exploring medical services. Implemented an intuitive, mobile-friendly design.",
+            "blog.item7.text": "Network planner: splits an IPv4 network with VLSM, explains the math step by step and generates the Cisco IOS configuration for the router and the switch. It validates every text so no commands can be slipped into the device.",
+            "blog.item8.text": "Inventory and sales REST API: sales, purchases and adjustments move stock in a single transaction, with JWT authentication, refresh tokens and integration tests against a real PostgreSQL."
         },
         es: {}
     };
