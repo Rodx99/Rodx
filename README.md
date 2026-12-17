@@ -10,18 +10,20 @@ Mi portafolio personal: quién soy, mi experiencia, mis proyectos y mi CV, en es
 
 ## Qué incluye
 
-- Perfil y habilidades por área: backend, Odoo, frontend, redes y sistemas, y seguridad aplicada.
+- Perfil y áreas: backend, Odoo, frontend, redes y sistemas, y seguridad aplicada.
 - Experiencia en mis pasantías (Appex Bolivia y Rocazit) y trabajos anteriores.
-- Proyectos propios: [NetPlanner](https://github.com/Rodx99/netplanner), [Librería API](https://github.com/Rodx99/libreria-api) y [TaskFlow](https://github.com/Rodx99/taskflow).
+- Proyectos propios con código público: [NetPlanner](https://github.com/Rodx99/netplanner), [Librería API](https://github.com/Rodx99/libreria-api) y [TaskFlow](https://github.com/Rodx99/taskflow).
 - Sitios en los que trabajé, con su link en vivo.
-- El [CV en PDF](cv/CV_Rodrigo_Robles_Lopez.pdf).
-- Selector de idioma español / inglés.
+- El [CV en PDF](cv/CV_Rodrigo_Robles_Lopez.pdf) y un formulario de contacto.
+- Español e inglés, y modo oscuro si el dispositivo lo pide.
 
 ## Tecnologías
 
-HTML, CSS y JavaScript con Bootstrap 4, jQuery, Owl Carousel, Isotope, WOW.js y Typed.js. Se publica con GitHub Pages.
+HTML, CSS y JavaScript sin frameworks ni librerías externas, con la letra Geist alojada en el mismo sitio. Se publica con GitHub Pages.
 
-Las traducciones están en `js/i18n.js`: el español sale del HTML y el inglés, de ese archivo.
+- `assets/css/site.css`: estilos y colores de los dos modos.
+- `assets/js/i18n.js`: el español sale del HTML y el inglés, de ese archivo.
+- `assets/js/site.js`: marca en el índice la sección que se está leyendo.
 
 ## Verlo en tu computadora
 
