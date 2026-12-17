@@ -19,7 +19,7 @@
         "nav.contact": "Contact",
         "links.email": "Email",
         "lang.label": "Change language: Spanish or English",
-        "profile.p1": "I am a Systems Engineering graduate from Santa Cruz de la Sierra, Bolivia, with ten months of software development internships: <strong>Odoo 17</strong> modules at Appex Bolivia and the <strong>React</strong> front end of a medical system at Rocazit. I have designed and built websites since 2023, and outside the internships I build my own projects, with public code.",
+        "profile.p1": "I am a Systems Engineering graduate from Santa Cruz de la Sierra, Bolivia, with ten months of software development internships: <strong>Odoo 17</strong> modules at Appex Bolivia and the <strong>React</strong> front end of a medical system at Rocazit. I have built websites since 2023, and outside the internships I build my own projects, with public code.",
         "profile.p2": "I took the networking courses based on the <strong>Cisco CCNA</strong> curriculum and I work with Linux, Docker and SQL databases. I am now specializing in <strong>application security</strong>: in my projects I already apply JWT authentication, role-based access control and input validation.",
         "skills.back.title": "Backend &amp; data",
         "skills.back.text": "C#, ASP.NET Core, Python, FastAPI, PostgreSQL, SQL Server and MySQL",
@@ -35,18 +35,12 @@
         "exp.2.date": "Sep – Dec 2024",
         "exp.2.role": "Web and frontend developer, internship",
         "exp.2.text": "React front end of Dr. Clic, a medical practice system with a Laravel and MySQL API. I built the dentistry module: the database extension and a responsive patient record with a visual odontogram. I also designed Rocazit's landing pages for each of its services, in line with its brand.",
-        "exp.3.date": "Aug – Dec 2024",
-        "exp.3.role": "Web designer and frontend developer",
-        "exp.3.text": "I designed and built the bookstore's online catalog: simple navigation, in-browser product filtering and a look that matches the brand.",
-        "exp.4.date": "Jul – Dec 2023",
-        "exp.4.role": "Web developer",
-        "exp.4.text": "I built the front end of the NutFiMed website, a nutrition, physical therapy and medicine center, designed to work well on phones.",
         "exp.cv": "View full résumé",
         "projects.own": "With public code",
         "work.title": "Client work",
         "work.appex": "Internship at Appex Bolivia",
         "work.rocazit": "Internship at Rocazit",
-        "work.other": "Other work",
+        "work.other": "University projects for real clients",
         "proj.netplanner": "Network planner: splits an IPv4 network with VLSM, explains the math step by step and generates the Cisco IOS configuration for the router and the switch. It validates every text so no commands can be slipped into the device.",
         "proj.libreria": "Inventory and sales REST API: sales, purchases and adjustments move stock in a single transaction, with JWT authentication, refresh tokens and integration tests against a real PostgreSQL.",
         "proj.taskflow": "Full-stack task manager: an ASP.NET Core REST API with Entity Framework Core and SQLite, documented with Swagger, and a React and TypeScript front end with optimistic updates and category and priority filters.",
@@ -54,13 +48,66 @@
         "site.drclic": "Medical platform · 2024",
         "site.influido": "English-learning landing page · 2024",
         "site.rocazit": "Corporate website · 2024 · archived version; the current site has changed",
-        "site.libreria": "Online catalog · 2024",
-        "site.nutfimed": "Health center · for Fisiomed · 2023",
+        "site.libreria": "Online catalog · template adapted as a team; I built the front end · 2024",
+        "site.nutfimed": "Fisiomed health center · template adapted as a team; I built the front end · 2023",
         "contact.text": "I am looking for an internship or a first job in IT support, infrastructure or development, in Santa Cruz or remote. Write to me on WhatsApp, by email or with this form.",
         "contact.name": "Name",
         "contact.email": "Email",
         "contact.message": "Message",
         "contact.send": "Send message",
+        "cases.back": "Back to portfolio",
+        "cases.title": "Design case studies",
+        "cases.lead": "Two pages I designed and built during my internship at Rocazit, told from the brief to the result: how I organized each one, which colors and typefaces I used, and what I improved later.",
+        "cases.index": "Case studies",
+        "cases.note": "The structure diagrams are reconstructed from the published sites. Screenshots are from December 2026.",
+        "cases.brief": "The brief",
+        "cases.structure": "Page structure",
+        "cases.palette": "Colors and type",
+        "cases.result": "Result",
+        "cases.live": "View the live site",
+        "cases.code": "View the code",
+        "cases.footer": "Need a site like these? Write to me on <a href=\"https://wa.me/59163389950\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> or at <a href=\"mailto:rlr50537@gmail.com\">rlr50537@gmail.com</a>, or see <a href=\"./\">my full portfolio</a>.",
+        "c1.meta": "English-learning landing page · internship at Rocazit · 2024",
+        "c1.alt.desk": "inFluido home on desktop: the question about improving your English and the Start now button",
+        "c1.alt.phone": "inFluido home on a phone",
+        "c1.brief": "Rocazit needed a page to sell an online English course. It had to explain what the course offers, what it costs and when the classes are, and lead visitors to sign up.",
+        "c1.role": "I designed and built it from scratch.",
+        "c1.s1": "Home: the visitor's question and “Start now!”",
+        "c1.s2": "Why choose inFluido: a different method",
+        "c1.s3": "Conversation topics",
+        "c1.s4": "Plans, with price and what each one includes",
+        "c1.s5": "Available schedules",
+        "c1.s6": "Frequently asked questions",
+        "c1.s7": "Contact",
+        "c1.c1": "Yellow",
+        "c1.c2": "Action orange",
+        "c1.c3": "Night blue",
+        "c1.c4": "Light background",
+        "c1.type": "Poppins for headings and Roboto for text. Orange waves repeat as a motif on the home section and the plans.",
+        "c1.alt.detail": "inFluido plans section: Normal and Full plans with price and benefits",
+        "c1.detail": "The two plans side by side, price first and benefits as a list, so they compare at a glance.",
+        "c1.result": "The site is still live on Rocazit's domain. In 2026 I replaced its animation library, whose address had stopped existing, with a small script of my own that does the same without third parties.",
+        "c4.meta": "Landing page for medical practice software · internship at Rocazit · 2024",
+        "c4.alt.desk": "Dr. Clic home on desktop with one of its messages and the button to request information",
+        "c4.alt.phone": "Dr. Clic home on a phone",
+        "c4.brief": "Dr. Clic is a system for medical practices. Rocazit needed a page that explained what it does, showed its features and plans, and led visitors to request a demo.",
+        "c4.role": "I designed the page. During the same internship I built the system's dentistry module in React: the patient record with a visual odontogram. That module is internal to the product, so here I only show the public page.",
+        "c4.s1": "Home: four messages in a carousel, each with a button to request information or a demo",
+        "c4.s2": "What is Dr. Clic?",
+        "c4.s3": "Features: dashboard, patients, schedule, medical history, orders and prescriptions, payments",
+        "c4.s4": "Software benefits",
+        "c4.s5": "Pricing plans",
+        "c4.s6": "Book a demo",
+        "c4.s7": "FAQ, testimonials and contact",
+        "c4.c1": "Teal green",
+        "c4.c2": "Light mint",
+        "c4.c3": "Dark gray",
+        "c4.c4": "Logo red",
+        "c4.type": "Inter and Roboto. Teal green marks the small headings and the features; red is kept for the logo only.",
+        "c4.alt.detail": "Dr. Clic features section with screenshots of the system: dashboard, patients and schedule",
+        "c4.detail": "Each feature is shown with a real screenshot of the system and its key points, so doctors see the product before requesting the demo.",
+        "c4.result": "The page is still live on Rocazit's domain, and the section to book a demo uses a Calendly calendar.",
+        "work.cases": "How I designed inFluido and Dr. Clic",
         "footer.text": "Built with HTML, CSS and JavaScript, no frameworks, and published on GitHub Pages. The code is at <a href=\"https://github.com/Rodx99/Rodx\" target=\"_blank\" rel=\"noopener\">github.com/Rodx99/Rodx</a>."
     };
 
@@ -75,6 +122,9 @@
         });
         document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
             spanish[el.getAttribute("data-i18n-aria")] = el.getAttribute("aria-label");
+        });
+        document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+            spanish[el.getAttribute("data-i18n-alt")] = el.getAttribute("alt");
         });
     }
 
@@ -97,6 +147,12 @@
             var value = dict[el.getAttribute("data-i18n-aria")];
             if (value !== undefined) {
                 el.setAttribute("aria-label", value);
+            }
+        });
+        document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+            var value = dict[el.getAttribute("data-i18n-alt")];
+            if (value !== undefined) {
+                el.setAttribute("alt", value);
             }
         });
         document.querySelectorAll("#langToggle [data-lang-opt]").forEach(function (el) {

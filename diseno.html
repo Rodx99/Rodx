@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Casos de diseño | Rodrigo Robles López</title>
+    <meta name="description" content="Dos páginas que diseñé y maqueté en mi pasantía en Rocazit: inFluido y Dr. Clic, desde el encargo hasta el resultado.">
+    <link rel="canonical" href="https://rodx99.github.io/Rodx/diseno.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rodx99.github.io/Rodx/diseno.html">
+    <meta property="og:title" content="Casos de diseño | Rodrigo Robles López">
+    <meta property="og:description" content="Dos páginas que diseñé y maqueté en mi pasantía en Rocazit, desde el encargo hasta el resultado.">
+    <meta property="og:image" content="https://rodx99.github.io/Rodx/assets/img/casos/influido-escritorio.webp">
+    <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0c1116" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+    <a class="saltar" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+    <div class="caso-marco">
+        <header class="caso-cabecera">
+            <div class="caso-cabecera__barra">
+                <a class="volver" href="./">
+                    <svg class="icono" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg>
+                    <span data-i18n="cases.back">Volver al portafolio</span>
+                </a>
+                <button class="idioma" id="langToggle" type="button" aria-label="Cambiar idioma: español o inglés" data-i18n-aria="lang.label">
+                    <span data-lang-opt="es">ES</span><span class="idioma__barra" aria-hidden="true">/</span><span data-lang-opt="en">EN</span>
+                </button>
+            </div>
+            <p class="caso-cabecera__autor">Rodrigo Robles López</p>
+            <h1 class="caso-cabecera__titulo" data-i18n="cases.title">Casos de diseño</h1>
+            <p class="caso-cabecera__bajada" data-i18n="cases.lead">Dos páginas que diseñé y maqueté en mi pasantía en Rocazit, contadas desde el encargo hasta el resultado: cómo ordené cada una, qué colores y letras usé, y qué mejoré después.</p>
+            <nav class="caso-indice" aria-label="Casos" data-i18n-aria="cases.index">
+                <ul>
+                    <li><a href="#influido">inFluido</a></li>
+                    <li><a href="#drclic">Dr. Clic</a></li>
+                </ul>
+            </nav>
+            <p class="caso-nota" data-i18n="cases.note">Los esquemas de estructura están reconstruidos a partir de los sitios publicados. Las capturas son de diciembre de 2026.</p>
+        </header>
+
+        <main id="contenido">
+            <!-- inFluido -->
+            <article id="influido" class="caso" aria-labelledby="t-influido">
+                <header class="caso__cabecera">
+                    <h2 id="t-influido" class="caso__titulo">inFluido</h2>
+                    <p class="caso__meta" data-i18n="c1.meta">Landing para aprender inglés · pasantía en Rocazit · 2024</p>
+                </header>
+
+                <figure class="caso__pantallas">
+                    <img class="caso__escritorio" src="assets/img/casos/influido-escritorio.webp" width="1280" height="800" alt="Portada de inFluido en computadora: la pregunta «¿Mejorar tu inglés y no ves progreso?» y el botón «¡Empieza ahora!»" data-i18n-alt="c1.alt.desk">
+                    <img class="caso__celular" src="assets/img/casos/influido-celular.webp" width="520" height="1125" alt="Portada de inFluido en el celular" data-i18n-alt="c1.alt.phone" loading="lazy" decoding="async">
+                </figure>
+
+                <div class="caso__cuerpo">
+                    <section class="caso__bloque">
+                        <h3 data-i18n="cases.brief">El encargo</h3>
+                        <p data-i18n="c1.brief">Rocazit necesitaba una página para vender un curso de inglés en línea. Tenía que explicar qué ofrece el curso, cuánto cuesta y en qué horarios, y llevar a anotarse.</p>
+                        <p data-i18n="c1.role">La diseñé y la maqueté desde cero.</p>
+                    </section>
+
+                    <section class="caso__bloque">
+                        <h3 data-i18n="cases.structure">Estructura de la página</h3>
+                        <ol class="esquema">
+                            <li class="esquema__portada" data-i18n="c1.s1">Portada: la pregunta del visitante y «¡Empieza ahora!»</li>
+                            <li data-i18n="c1.s2">Por qué elegir inFluido: una metodología diferente</li>
+                            <li data-i18n="c1.s3">Temas de interés para conversar</li>
+                            <li data-i18n="c1.s4">Planes, con precio y lo que incluye cada uno</li>
+                            <li data-i18n="c1.s5">Horarios disponibles</li>
+                            <li data-i18n="c1.s6">Preguntas frecuentes</li>
+                            <li data-i18n="c1.s7">Contacto</li>
+                        </ol>
+                    </section>
+
+                    <section class="caso__bloque">
+                        <h3 data-i18n="cases.palette">Colores y letras</h3>
+                        <ul class="paleta">
+                            <li><span class="paleta__muestra" style="background:#ffd653"></span><span data-i18n="c1.c1">Amarillo</span><span class="paleta__hex">#FFD653</span></li>
+                            <li><span class="paleta__muestra" style="background:#ff922c"></span><span data-i18n="c1.c2">Naranja de acción</span><span class="paleta__hex">#FF922C</span></li>
+                            <li><span class="paleta__muestra" style="background:#182333"></span><span data-i18n="c1.c3">Azul noche</span><span class="paleta__hex">#182333</span></li>
+                            <li><span class="paleta__muestra" style="background:#f8f9fa"></span><span data-i18n="c1.c4">Fondo claro</span><span class="paleta__hex">#F8F9FA</span></li>
+                        </ul>
+                        <p class="caso__letras" data-i18n="c1.type">Poppins para los títulos y Roboto para el texto. Las ondas naranjas se repiten como motivo en la portada y en los planes.</p>
+                    </section>
+
+                    <figure class="caso__detalle">
+                        <img src="assets/img/casos/influido-detalle.webp" width="1280" height="800" alt="Sección de planes de inFluido: Plan Normal y Plan Full con precio y beneficios" data-i18n-alt="c1.alt.detail" loading="lazy" decoding="async">
+                        <figcaption data-i18n="c1.detail">Los dos planes, lado a lado, con el precio arriba y lo que incluye en lista, para comparar de un vistazo.</figcaption>
+                    </figure>
+
+                    <section class="caso__bloque caso__bloque--ancho">
+                        <h3 data-i18n="cases.result">Resultado</h3>
+                        <p data-i18n="c1.result">El sitio sigue en línea en el dominio de Rocazit. En 2026 reemplacé su librería de animaciones, cuya dirección había dejado de existir, por un script propio que hace lo mismo sin depender de terceros.</p>
+                        <ul class="caso__enlaces">
+                            <li><a class="enlace-flecha" href="https://influido.rocazit.com/" target="_blank" rel="noopener"><span data-i18n="cases.live">Ver el sitio en vivo</span><svg class="icono icono--flecha" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 13.5l7-7M7.5 6.5h6v6"/></svg></a></li>
+                            <li><a class="enlace-flecha" href="https://github.com/Rodx99/influido" target="_blank" rel="noopener"><span data-i18n="cases.code">Ver el código</span><svg class="icono icono--flecha" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 13.5l7-7M7.5 6.5h6v6"/></svg></a></li>
+                        </ul>
+                    </section>
+                </div>
+            </article>
+
+            <!-- Dr. Clic -->
+            <article id="drclic" class="caso" aria-labelledby="t-drclic">
+                <header class="caso__cabecera">
+                    <h2 id="t-drclic" class="caso__titulo">Dr. Clic</h2>
+                    <p class="caso__meta" data-i18n="c4.meta">Landing de un software para consultorios médicos · pasantía en Rocazit · 2024</p>
+                </header>
+
+                <figure class="caso__pantallas">
+                    <img class="caso__escritorio" src="assets/img/casos/drclic-escritorio.webp" width="1280" height="800" alt="Portada de Dr. Clic en computadora con uno de sus mensajes y el botón para pedir información" data-i18n-alt="c4.alt.desk" loading="lazy" decoding="async">
+                    <img class="caso__celular" src="assets/img/casos/drclic-celular.webp" width="520" height="1125" alt="Portada de Dr. Clic en el celular" data-i18n-alt="c4.alt.phone" loading="lazy" decoding="async">
+                </figure>
+
+                <div class="caso__cuerpo">
+                    <section class="caso__bloque">
+                        <h3 data-i18n="cases.brief">El encargo</h3>
+                        <p data-i18n="c4.brief">Dr. Clic es un sistema para consultorios médicos. Rocazit necesitaba una página que explicara qué hace, mostrara sus funciones y sus planes, y llevara a pedir una demo.</p>
+                        <p data-i18n="c4.role">Diseñé la página. En la misma pasantía hice en React el módulo de odontología del sistema: la ficha del paciente con un odontograma visual. Ese módulo es interno del producto, así que acá muestro solo la página pública.</p>
+                    </section>
+
+                    <section class="caso__bloque">
+                        <h3 data-i18n="cases.structure">Estructura de la página</h3>
+                        <ol class="esquema">
+                            <li class="esquema__portada" data-i18n="c4.s1">Portada: cuatro mensajes en carrusel, cada uno con su botón para pedir información o una demo</li>
+                            <li data-i18n="c4.s2">¿Qué es Dr. Clic?</li>
+                            <li data-i18n="c4.s3">Funcionalidades: inicio, pacientes, agenda, historial clínico, órdenes y recetas, pagos</li>
+                            <li data-i18n="c4.s4">Beneficios del software</li>
+                            <li data-i18n="c4.s5">Planes de pago</li>
+                            <li data-i18n="c4.s6">Agenda una demo</li>
+                            <li data-i18n="c4.s7">Preguntas frecuentes, testimonios y contacto</li>
+                        </ol>
+                    </section>
+
+                    <section class="caso__bloque">
+                        <h3 data-i18n="cases.palette">Colores y letras</h3>
+                        <ul class="paleta">
+                            <li><span class="paleta__muestra" style="background:#18bda8"></span><span data-i18n="c4.c1">Verde agua</span><span class="paleta__hex">#18BDA8</span></li>
+                            <li><span class="paleta__muestra" style="background:#cee9e4"></span><span data-i18n="c4.c2">Menta claro</span><span class="paleta__hex">#CEE9E4</span></li>
+                            <li><span class="paleta__muestra" style="background:#383838"></span><span data-i18n="c4.c3">Gris oscuro</span><span class="paleta__hex">#383838</span></li>
+                            <li><span class="paleta__muestra" style="background:#ff1527"></span><span data-i18n="c4.c4">Rojo del logo</span><span class="paleta__hex">#FF1527</span></li>
+                        </ul>
+                        <p class="caso__letras" data-i18n="c4.type">Inter y Roboto. El verde agua marca los títulos pequeños y las funciones; el rojo queda solo para el logo.</p>
+                    </section>
+
+                    <figure class="caso__detalle">
+                        <img src="assets/img/casos/drclic-detalle.webp" width="1280" height="800" alt="Sección de funcionalidades de Dr. Clic con capturas del sistema: inicio, pacientes y agenda" data-i18n-alt="c4.alt.detail" loading="lazy" decoding="async">
+                        <figcaption data-i18n="c4.detail">Cada función se muestra con una captura real del sistema y sus puntos clave, para que el médico vea el producto antes de pedir la demo.</figcaption>
+                    </figure>
+
+                    <section class="caso__bloque caso__bloque--ancho">
+                        <h3 data-i18n="cases.result">Resultado</h3>
+                        <p data-i18n="c4.result">La página sigue en línea en el dominio de Rocazit, y la sección para agendar una demo usa un calendario de Calendly.</p>
+                        <ul class="caso__enlaces">
+                            <li><a class="enlace-flecha" href="https://drclic.rocazit.com/" target="_blank" rel="noopener"><span data-i18n="cases.live">Ver el sitio en vivo</span><svg class="icono icono--flecha" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 13.5l7-7M7.5 6.5h6v6"/></svg></a></li>
+                        </ul>
+                    </section>
+                </div>
+            </article>
+
+        </main>
+
+        <footer class="pie caso-pie">
+            <p data-i18n="cases.footer">¿Necesitás un sitio así? Escribime por <a href="https://wa.me/59163389950" target="_blank" rel="noopener">WhatsApp</a> o a <a href="mailto:rlr50537@gmail.com">rlr50537@gmail.com</a>, o mirá <a href="./">mi portafolio completo</a>.</p>
+        </footer>
+    </div>
+
+    <script src="assets/js/i18n.js" defer></script>
+</body>
+</html>

@@ -42,6 +42,7 @@
     --texto-m: 1rem;
     --texto-l: 1.125rem;
     --texto-xl: 1.375rem;
+    --texto-caso: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem);
     --texto-nombre: clamp(2.375rem, 1.6rem + 2.6vw, 3.25rem);
 
     --espacio-1: 0.25rem;
@@ -55,6 +56,7 @@
     --espacio-9: 6rem;
 
     --radio: 8px;
+    --radio-celular: 14px;
     --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
     --rapido: 160ms;
     --normal: 240ms;
@@ -785,4 +787,278 @@ html {
     display: block;
     max-width: 40rem;
     padding-top: var(--espacio-9);
+}
+
+/* ---------- Design case studies (diseno.html) ---------- */
+
+.caso-marco {
+    max-width: 68rem;
+    margin: 0 auto;
+    padding: var(--espacio-6) var(--espacio-5) var(--espacio-7);
+}
+
+@media (min-width: 64em) {
+    .caso-marco {
+        padding: var(--espacio-7) var(--espacio-7) var(--espacio-7);
+    }
+}
+
+.caso-cabecera__barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--espacio-4);
+}
+
+.volver {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espacio-2);
+    min-height: 2.75rem;
+    color: var(--tinta-2);
+    font-size: var(--texto-s);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.volver .icono {
+    color: var(--acento);
+    transition: transform var(--rapido) var(--ease-out);
+}
+
+.volver:hover .icono {
+    transform: translateX(-2px);
+}
+
+.caso-cabecera__autor {
+    margin-top: var(--espacio-8);
+    color: var(--tinta-3);
+    font-size: var(--texto-s);
+    font-weight: 500;
+}
+
+.caso-cabecera__titulo {
+    margin-top: var(--espacio-2);
+    color: var(--tinta);
+    font-size: var(--texto-nombre);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+}
+
+.caso-cabecera__bajada {
+    margin-top: var(--espacio-4);
+    max-width: 52ch;
+    font-size: var(--texto-l);
+}
+
+.caso-indice ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espacio-2) var(--espacio-5);
+    margin-top: var(--espacio-6);
+    font-weight: 500;
+}
+
+.caso-nota {
+    margin-top: var(--espacio-5);
+    color: var(--tinta-3);
+    font-size: var(--texto-xs);
+}
+
+.caso {
+    margin-top: var(--espacio-9);
+    padding-top: var(--espacio-7);
+    border-top: 1px solid var(--regla);
+    scroll-margin-top: var(--espacio-5);
+}
+
+.caso__titulo {
+    color: var(--tinta);
+    font-size: var(--texto-caso);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+}
+
+.caso__meta {
+    margin-top: var(--espacio-2);
+    color: var(--tinta-3);
+}
+
+/* Desktop and phone screens side by side; the phone sits lower so both read as one view. */
+.caso__pantallas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 30%;
+    gap: var(--espacio-4);
+    align-items: end;
+    margin: var(--espacio-6) 0 0;
+}
+
+@media (min-width: 48em) {
+    .caso__pantallas {
+        grid-template-columns: minmax(0, 1fr) 11.5rem;
+        gap: var(--espacio-5);
+    }
+}
+
+.caso__pantallas img,
+.caso__detalle img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--regla);
+    border-radius: var(--radio);
+    background: var(--superficie);
+}
+
+.caso__celular {
+    border-radius: var(--radio-celular);
+}
+
+.caso__cuerpo {
+    display: grid;
+    gap: var(--espacio-7);
+    margin-top: var(--espacio-7);
+}
+
+@media (min-width: 56em) {
+    .caso__cuerpo {
+        grid-template-columns: 1fr 1fr;
+        column-gap: var(--espacio-8);
+    }
+
+    .caso__detalle,
+    .caso__bloque--ancho {
+        grid-column: 1 / -1;
+    }
+}
+
+.caso__bloque h3 {
+    margin-bottom: var(--espacio-3);
+    color: var(--tinta);
+    font-size: var(--texto-l);
+    font-weight: 600;
+}
+
+.caso__bloque p + p {
+    margin-top: var(--espacio-3);
+}
+
+.caso__bloque--ancho > p {
+    max-width: 65ch;
+}
+
+/* Page structure, drawn as a wireframe: one block per section, in reading order. */
+.esquema {
+    display: grid;
+    gap: var(--espacio-2);
+    counter-reset: bloque;
+}
+
+.esquema li {
+    display: grid;
+    grid-template-columns: 1.75rem 1fr;
+    align-items: center;
+    min-height: 2.5rem;
+    padding: var(--espacio-2) var(--espacio-3);
+    border: 1px solid var(--regla);
+    border-radius: 6px;
+    background: var(--superficie);
+    font-size: var(--texto-s);
+    counter-increment: bloque;
+}
+
+.esquema li::before {
+    content: counter(bloque);
+    color: var(--tinta-3);
+    font-size: var(--texto-xs);
+    font-variant-numeric: tabular-nums;
+}
+
+.esquema__portada {
+    min-height: 4.5rem;
+    border-color: color-mix(in srgb, var(--acento) 45%, var(--regla));
+}
+
+.paleta {
+    display: grid;
+    gap: var(--espacio-2);
+}
+
+.paleta li {
+    display: grid;
+    grid-template-columns: 2rem 1fr auto;
+    align-items: center;
+    gap: var(--espacio-3);
+    font-size: var(--texto-s);
+}
+
+.paleta__muestra {
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid var(--regla);
+    border-radius: 6px;
+}
+
+.paleta__hex {
+    color: var(--tinta-3);
+    font-size: var(--texto-xs);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+}
+
+.caso__letras {
+    margin-top: var(--espacio-4);
+    font-size: var(--texto-s);
+}
+
+.caso__detalle {
+    margin: 0;
+}
+
+.caso__detalle figcaption {
+    margin-top: var(--espacio-3);
+    color: var(--tinta-3);
+    font-size: var(--texto-s);
+}
+
+.cifras {
+    margin-bottom: var(--espacio-4);
+    border-top: 1px solid var(--regla);
+}
+
+.cifras div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--espacio-4);
+    padding: var(--espacio-3) 0;
+    border-bottom: 1px solid var(--regla);
+}
+
+.cifras dt {
+    font-size: var(--texto-s);
+}
+
+.cifras dd {
+    color: var(--tinta);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.caso__enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espacio-2) var(--espacio-6);
+}
+
+.caso__enlaces .enlace-flecha {
+    margin-top: var(--espacio-4);
+}
+
+.caso-pie {
+    margin-top: var(--espacio-9);
+}
+
+.enlace-flecha--casos {
+    margin: 0 0 var(--espacio-2);
 }
