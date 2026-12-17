@@ -53,7 +53,7 @@
         "site.g8": "Odoo e-commerce · 2025–2026 · the site has changed since",
         "site.drclic": "Medical platform · 2024",
         "site.influido": "English-learning landing page · 2024",
-        "site.rocazit": "Corporate website · 2024",
+        "site.rocazit": "Corporate website · 2024 · archived version; the current site has changed",
         "site.libreria": "Online catalog · 2024",
         "site.nutfimed": "Health center · for Fisiomed · 2023",
         "contact.text": "I am looking for an internship or a first job in IT support, infrastructure or development, in Santa Cruz or remote. Write to me on WhatsApp, by email or with this form.",
