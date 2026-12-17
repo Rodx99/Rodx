@@ -454,15 +454,24 @@ html {
 
 @media (min-width: 64em) {
     .seccion__titulo {
+        position: static;
+        margin: 0 0 var(--espacio-6);
+        padding: 0;
+        background: none;
+        border: 0;
+        font-size: 1.375rem;
+        letter-spacing: -0.02em;
+    }
+
+    /* The profile opens the page next to the name; the index already labels it. */
+    #perfil .seccion__titulo {
         position: absolute;
         width: 1px;
         height: 1px;
         margin: -1px;
-        padding: 0;
         overflow: hidden;
         clip: rect(0 0 0 0);
         white-space: nowrap;
-        border: 0;
     }
 }
 
