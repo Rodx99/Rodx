@@ -645,6 +645,15 @@ html {
     position: relative;
 }
 
+/* A second link inside an entry sits above the stretched title link, sized to its text. */
+.proyecto__vivo {
+    position: relative;
+    width: fit-content;
+    margin-top: var(--espacio-2);
+    font-size: var(--texto-s);
+    font-weight: 500;
+}
+
 .proyecto__meta {
     margin-top: var(--espacio-1);
     color: var(--tinta-3);

@@ -42,6 +42,7 @@
         "work.rocazit": "Internship at Rocazit",
         "work.other": "University projects for real clients",
         "proj.netplanner": "Network planner: splits an IPv4 network with VLSM, explains the math step by step and generates the Cisco IOS configuration for the router and the switch. It validates every text so no commands can be slipped into the device.",
+        "proj.netplanner.vivo": "Try it live",
         "proj.libreria": "Inventory and sales REST API: sales, purchases and adjustments move stock in a single transaction, with JWT authentication, refresh tokens and integration tests against a real PostgreSQL.",
         "proj.taskflow": "Full-stack task manager: an ASP.NET Core REST API with Entity Framework Core and SQLite, documented with Swagger, and a React and TypeScript front end with optimistic updates and category and priority filters.",
         "site.g8": "Odoo e-commerce · 2025–2026 · the site has changed since",
