@@ -915,6 +915,129 @@ html {
     border-radius: var(--radio-celular);
 }
 
+/* Screenshots open at full size; the corner mark says so on touch screens, where there is no hover.
+   It sits bottom-left because both sites have their own round "back to top" button bottom-right. */
+.ampliable {
+    position: relative;
+    display: block;
+    border-radius: var(--radio);
+    cursor: zoom-in;
+}
+
+.ampliable__marca {
+    position: absolute;
+    left: var(--espacio-2);
+    bottom: var(--espacio-2);
+    display: inline-grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid var(--regla);
+    border-radius: var(--radio);
+    background: var(--superficie);
+    color: var(--tinta-2);
+    transition: color var(--rapido) var(--ease-out), border-color var(--rapido) var(--ease-out);
+}
+
+.ampliable__marca .icono {
+    width: 1rem;
+    height: 1rem;
+}
+
+.ampliable:hover .ampliable__marca,
+.ampliable:focus-visible .ampliable__marca {
+    border-color: color-mix(in srgb, var(--acento) 45%, var(--regla));
+    color: var(--acento);
+}
+
+.visualmente-oculto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* Full-size viewer: an opaque sheet, the screenshot at its real pixel size, panned by touch or scroll. */
+html:has(.visor[open]) {
+    overflow: hidden;
+}
+
+.visor {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: var(--fondo);
+    color: var(--tinta);
+}
+
+.visor[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.visor::backdrop {
+    background: var(--fondo);
+}
+
+.visor__barra {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-4);
+    padding: var(--espacio-2) var(--espacio-5);
+    border-bottom: 1px solid var(--regla);
+}
+
+.visor__ayuda {
+    margin: 0;
+    color: var(--tinta-3);
+    font-size: var(--texto-xs);
+}
+
+.visor__cerrar {
+    display: inline-grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-left: auto;
+    border: 1px solid var(--regla);
+    border-radius: var(--radio);
+    background: var(--superficie);
+    color: var(--tinta-2);
+    cursor: pointer;
+    transition: color var(--rapido) var(--ease-out), border-color var(--rapido) var(--ease-out);
+}
+
+.visor__cerrar:hover {
+    border-color: color-mix(in srgb, var(--tinta-3) 45%, var(--regla));
+    color: var(--tinta);
+}
+
+.visor__lienzo {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    padding: var(--espacio-5);
+    overflow: auto;
+    overscroll-behavior: contain;
+    cursor: zoom-out;
+}
+
+.visor__lienzo img {
+    max-width: none;
+    margin: auto;
+    border: 1px solid var(--regla);
+    border-radius: var(--radio);
+    background: var(--superficie);
+    cursor: default;
+}
+
 .caso__cuerpo {
     display: grid;
     gap: var(--espacio-7);
